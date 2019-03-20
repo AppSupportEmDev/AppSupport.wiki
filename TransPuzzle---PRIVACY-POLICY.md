@@ -10,7 +10,7 @@ The data we collect depends on the context of your interactions with us, the cho
 
 2. USE OF PERSONAL DATA
 
-Personal data submitted on our websites will be used for the purposes specified in this privacy policy or in relevant parts of the website in question. In addition to the uses identified elsewhere in this privacy policy, we may use your personal information to:
+In addition to the uses identified elsewhere in this privacy policy, we may use your personal information to:
 Send information (other than marketing communications) to you which we think may be of interest to you by post, email or similar technology
 
 3. OTHER DISCLOSURES
@@ -39,5 +39,5 @@ We retain your Personal Data as long as needed to provide services or products t
  
 5. CONTACT US
 
-If you would like to update your Personal Information or have any questions or concerns about your privacy, you may contact us through email at app setting page. As mentioned above, if you would like to remove your personal information, please contact us.
+If you would like to update your Personal Information or have any questions or concerns about your privacy, you may contact us through email. As mentioned above, if you would like to remove your personal information, please contact us.
 Email: yis1255@163.com
