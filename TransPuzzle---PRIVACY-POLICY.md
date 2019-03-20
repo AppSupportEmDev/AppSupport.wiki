@@ -4,7 +4,6 @@ Your privacy is important to us. When you visit or use any of TransPuzzle proper
 TransPuzzle user understands that the present Privacy Policy is subject to immaterial changes made by TransPuzzle at any time at its sole discretion, and you agree to be bound by these modifications, changes and/or revisions. If there is any material change in the content of this Privacy Policy, we will notify you and regain your consent before the change takes effect.
 
 
-
 1.      COLLECTION OF INFORMATION
 
 The data we collect depends on the context of your interactions with us, the choices you make, including your privacy settings, and the products and features you use.
@@ -28,20 +27,13 @@ In addition to the disclosures reasonably necessary for the purposes identified 
 -       To enforce our agreements, protect our application integrity and require or enforce our terms of use
 
 
-
 4.  YOUR RIGHTS
 
- 
 Subject to limitations in applicable law, you are entitled to object to or request the restriction of processing of your Personal Data, and to request access to, rectification, erasure and portability of your own Personal Data. 
-
- 
 
 Requests should be submitted by contacting us through email at app setting page.
 
- 
-
 If you are aware of changes or inaccuracies in your information, you should inform us of such changes so that our records may be updated or corrected.
-
 
 We retain your Personal Data as long as needed to provide services or products to you, or as required or permitted by applicable laws.
 
@@ -49,3 +41,4 @@ We retain your Personal Data as long as needed to provide services or products t
 5.  CONTACT US
 
 If you would like to update your Personal Information or have any questions or concerns about your privacy, you may contact us through email at app setting page. As mentioned above, if you would like to remove your personal information, please contact us.
+Email: yis1255@163.com
